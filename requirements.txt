@@ -1,0 +1,15 @@
+fastapi>=0.95
+uvicorn[standard]>=0.22
+pydantic
+requests
+numpy
+scipy
+nltk
+textstat
+sentence-transformers
+faiss-cpu
+transformers
+torch
+streamlit
+pytest
+ipykernel

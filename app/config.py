@@ -1,0 +1,4 @@
+# Config constants for thresholds and model paths
+EMBEDDING_MODEL_NAME = "all-MiniLM-L6-v2"
+WATERMARK_REPEAT_THRESHOLD = 0.05
+PLAGIARISM_SIMILARITY_THRESHOLD = 0.75

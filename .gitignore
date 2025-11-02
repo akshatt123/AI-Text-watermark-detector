@@ -1,0 +1,54 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+
+# Environment files
+.env
+.env.*
+
+# IDE / editor
+.vscode/
+.idea/
+
+# Python caches
+.pytest_cache/
+.mypy_cache/
+.cache/
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Model & dataset caches
+app/models/model_cache/
+app/models/saved_models/
+model_cache/
+__MODELS__/
+
+# HuggingFace cache (if present)
+hf_hub_cache/
+
+# Large model files (optional - remove if you want them versioned)
+app/models/saved_models/
+*.safetensors
+*.bin
+*.pt
+pytorch_model.bin
+
+# Jupyter
+.ipynb_checkpoints/
+
+#dataset
+data/
+
