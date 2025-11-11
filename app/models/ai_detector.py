@@ -27,7 +27,7 @@
 #         # repo ids (and validate them), which is the cause of the error
 #         # reported: 'Repo id must use alphanumeric chars ...'.
 #         if not os.path.isdir(self.model_dir):
-#             print(f"⚠️ Model directory not found at {self.model_dir}. Skipping transformer load.")
+#             print(f" Model directory not found at {self.model_dir}. Skipping transformer load.")
 #             self.use_transformers = False
 #             return
 
@@ -36,7 +36,7 @@
 #             self.model = AutoModelForSequenceClassification.from_pretrained(self.model_dir)
 #             self.use_transformers = True
 #         except Exception as e:
-#             print("⚠️ Could not load transformer model:", e)
+#             print("Could not load transformer model:", e)
 #             self.use_transformers = False
 
 #     def predict(self, text: str) -> Dict:
@@ -74,7 +74,7 @@
 #                     "model": self.model_dir
 #                 }
 #             except Exception as e:
-#                 print("⚠️ Prediction failed:", e)
+#                 print(" Prediction failed:", e)
 
 #         # fallback heuristic with more balanced features
 #         tokens = text.split()
@@ -169,11 +169,11 @@ class AIDetector:
             
             # Set model to evaluation mode
             self.model.eval()
-            print(f"✅ Loaded AI detection model ({MODEL_ID}) successfully")
+            print(f" Loaded AI detection model ({MODEL_ID}) successfully")
             self.is_ready = True
             
         except Exception as e:
-            print(f"⚠️ Could not load AI detection model: {e}")
+            print(f"Could not load AI detection model: {e}")
             self.is_ready = False
 
     def predict(self, text: str) -> Dict:
@@ -236,7 +236,7 @@ class AIDetector:
                 }
 
         except Exception as e:
-            print(f"⚠️ Prediction failed: {e}")
+            print(f"Prediction failed: {e}")
             return {
                 "error": str(e),
                 "ai_probability": 0.5,
